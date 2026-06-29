@@ -30,6 +30,12 @@ export default async function AppLayout({
           >
             Dashboard
           </Link>
+          <Link
+            href="/settings"
+            className="rounded-lg px-2 py-2 text-muted-foreground transition hover:bg-muted hover:text-foreground"
+          >
+            Settings
+          </Link>
           {isAdmin ? (
             <Link
               href="/admin"
